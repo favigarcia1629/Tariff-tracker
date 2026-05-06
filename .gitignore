@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+/tmp/tariff_tracker_cache/
+data/cache/
+*.parquet
